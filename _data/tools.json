@@ -1331,6 +1331,14 @@
     "featured": false
   },
   {
+    "name": "RektCalc",
+    "url": "https://rektcalc.com",
+    "description": "Free crypto futures calculator for liquidation price, position sizing, PnL and funding-rate across major exchanges.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -6866,6 +6874,3 @@
     "featured": false
   }
 ]
-
-
-

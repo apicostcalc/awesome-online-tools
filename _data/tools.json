@@ -1515,6 +1515,14 @@
     "featured": false
   },
   {
+    "name": "APICostCalc",
+    "url": "https://apicostcalc.com",
+    "description": "Free calculator to compare LLM API pricing across OpenAI, Anthropic, Google and other providers by token usage.",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
@@ -6866,6 +6874,3 @@
     "featured": false
   }
 ]
-
-
-
